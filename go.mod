@@ -10,7 +10,7 @@ require (
 	github.com/goccy/go-yaml v1.19.2
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51
-	github.com/lestrrat-go/strftime v1.2.1
+	github.com/lestrrat-go/strftime v1.2.3
 	golang.org/x/sync v0.24.0
 	golang.org/x/text v0.43.0
 )
